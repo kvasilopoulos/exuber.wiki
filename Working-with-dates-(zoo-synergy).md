@@ -1,0 +1,1 @@
+The most common problem working with dates and time series in R is to correctly parse the Date column `as.Date` format.

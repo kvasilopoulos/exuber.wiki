@@ -1,3 +1,3 @@
-Welcome to the exuber wiki!
+# Welcome to the exuber wiki!
 
-* Working with dates (zoo synergy)
+* [[Working with dates (zoo synergy)]]

@@ -45,6 +45,7 @@ df %>%
 ```
 # Customizing autoplot.datestamp
 
+```
 df  %>% 
   datestamp() %>% 
   fortify()  %>%  
@@ -57,3 +58,4 @@ df  %>%
         plot.margin = margin(1, 1, 0, 0, "cm"),
         axis.text.y = element_text(face = "bold", size = 8, hjust = 0)) + 
   scale_colour_manual(values=rep("black", NCOL(df))) # or scale_color_brewer(palette = "Blues") 
+```
